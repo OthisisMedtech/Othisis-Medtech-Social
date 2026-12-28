@@ -1,0 +1,379 @@
+1
+00:00:01,073 --> 00:00:05,317
+Straight leg raise on the left is positive at fifty degrees.
+
+2
+00:00:05,550 --> 00:00:09,282
+Denise hears what you found, and the note has a number to work with.
+
+3
+00:00:09,770 --> 00:00:11,921
+Denise hurt her back helping her son move,
+
+4
+00:00:11,941 --> 00:00:15,001
+and today is her first physical therapy visit.
+
+5
+00:00:15,261 --> 00:00:19,943
+Over the next six weeks, her therapist will write an evaluation, daily notes,
+
+6
+00:00:19,963 --> 00:00:25,124
+a progress report, a discharge summary, and a letter to her doctor.
+
+7
+00:00:25,650 --> 00:00:28,010
+There are two ways to make them in Othisis,
+
+8
+00:00:28,030 --> 00:00:30,974
+and you can use either one, or both together.
+
+9
+00:00:31,225 --> 00:00:34,401
+The first way starts with what is said in the room.
+
+10
+00:00:35,145 --> 00:00:39,262
+Start with the evaluation, because every later report looks back to it.
+
+11
+00:00:39,520 --> 00:00:42,695
+Open Templates, and click New template.
+
+12
+00:00:42,898 --> 00:00:46,257
+If you already have an evaluation you like, choose From a note
+
+13
+00:00:46,277 --> 00:00:50,312
+I like, take out the patient's details, and paste it in.
+
+14
+00:00:50,584 --> 00:00:52,924
+Its headings become your sections.
+
+15
+00:00:53,243 --> 00:00:57,045
+When it looks right, click Star, and it's ready to pick after a visit.
+
+16
+00:00:57,755 --> 00:01:01,558
+Now see Denise the way you always do, and let the session record.
+
+17
+00:01:02,140 --> 00:01:05,826
+After the visit, the first thing you'll see is a SOAP note.
+
+18
+00:01:06,051 --> 00:01:07,876
+Read it, approve it, then click the
+
+19
+00:01:07,896 --> 00:01:10,794
+plus and choose your initial evaluation.
+
+20
+00:01:11,025 --> 00:01:13,818
+Here is the same visit, under your own headings.
+
+21
+00:01:14,063 --> 00:01:18,086
+Her left foot goes numb when she drives, and that sits in her history.
+
+22
+00:01:18,489 --> 00:01:20,094
+Her goal is to lift her granddaughter,
+
+23
+00:01:20,114 --> 00:01:23,278
+about twenty-five pounds, within six weeks.
+
+24
+00:01:23,655 --> 00:01:28,178
+Her Oswestry score is thirty-eight percent, so you have a starting point.
+
+25
+00:01:28,619 --> 00:01:33,176
+Past treatment says Not mentioned, because nobody brought it up.
+
+26
+00:01:33,350 --> 00:01:37,385
+That's useful to see, because you can ask her and add the answer.
+
+27
+00:01:37,788 --> 00:01:42,740
+To check a line, click Show sources, then click the time beside it.
+
+28
+00:01:42,898 --> 00:01:45,296
+It opens the words she said.
+
+29
+00:01:45,945 --> 00:01:50,143
+The other reports work the same way, with one template for each.
+
+30
+00:01:50,704 --> 00:01:54,449
+A week later, Denise is back, and you choose your daily note.
+
+31
+00:01:54,799 --> 00:01:59,054
+It holds what she said, what you did, how she responded, and what's next.
+
+32
+00:01:59,819 --> 00:02:03,377
+As you measure, say the first number and today's number together.
+
+33
+00:02:03,749 --> 00:02:08,237
+Bending forward was forty degrees at the start, and it's sixty today.
+
+34
+00:02:08,457 --> 00:02:12,922
+The report puts them on one line, beside the reason she still needs you.
+
+35
+00:02:13,642 --> 00:02:16,957
+On the last visit, you choose the discharge summary.
+
+36
+00:02:17,261 --> 00:02:19,796
+Her Oswestry score is down to eight percent,
+
+37
+00:02:19,816 --> 00:02:22,481
+and she lifts her granddaughter every day.
+
+38
+00:02:23,150 --> 00:02:25,336
+Now click the plus once more, and make the
+
+39
+00:02:25,356 --> 00:02:28,067
+letter to her doctor from that same visit.
+
+40
+00:02:28,500 --> 00:02:30,814
+Keep it to three short parts, which are where she
+
+41
+00:02:30,834 --> 00:02:34,022
+is now, what you measured, and what happens next.
+
+42
+00:02:35,165 --> 00:02:37,551
+The second way starts with forms.
+
+43
+00:02:37,803 --> 00:02:40,732
+A form asks the same questions every time,
+
+44
+00:02:40,752 --> 00:02:42,639
+and works out the score for you.
+
+45
+00:02:43,397 --> 00:02:48,222
+Go to the Forms page, click New form, and you'll see three kinds.
+
+46
+00:02:48,530 --> 00:02:52,704
+An intake form collects her history, and it has no score.
+
+47
+00:02:53,116 --> 00:02:58,021
+A patient form has scored answers, so you can follow the change over time.
+
+48
+00:02:58,386 --> 00:03:00,526
+And a clinician form holds what you
+
+49
+00:03:00,546 --> 00:03:03,942
+measure, like range of motion in degrees.
+
+50
+00:03:04,798 --> 00:03:08,636
+Let's build the scored one, and call it Back function check.
+
+51
+00:03:08,998 --> 00:03:13,799
+Click Add field, type your question, and give each answer its points.
+
+52
+00:03:14,235 --> 00:03:18,734
+Then set how the score is worked out, and whether a lower score is better.
+
+53
+00:03:19,123 --> 00:03:21,858
+The preview shows you what Denise will see.
+
+54
+00:03:22,166 --> 00:03:24,688
+Before you save, confirm that your clinic wrote the
+
+55
+00:03:24,708 --> 00:03:27,211
+questions, or has the right to use them.
+
+56
+00:03:27,895 --> 00:03:33,091
+Now open Denise's page, go to her Forms tab, and click Assign.
+
+57
+00:03:33,498 --> 00:03:37,719
+Tick the forms she needs, and email them to her in one secure link.
+
+58
+00:03:38,181 --> 00:03:40,391
+If you want a form to come back every thirty
+
+59
+00:03:40,411 --> 00:03:44,387
+days, or before every progress note, set that here.
+
+60
+00:03:45,161 --> 00:03:48,159
+At home, Denise confirms her date of birth, and
+
+61
+00:03:48,179 --> 00:03:50,821
+answers one question at a time on her phone.
+
+62
+00:03:51,147 --> 00:03:53,777
+She doesn't need an account or a password.
+
+63
+00:03:54,336 --> 00:03:56,278
+Before she walks in, her answers are on
+
+64
+00:03:56,298 --> 00:03:58,847
+her page, with the score worked out.
+
+65
+00:03:59,420 --> 00:04:03,060
+During the visit, you add your own measurements to the clinician form.
+
+66
+00:04:03,646 --> 00:04:07,982
+Then start a new note, and pick Initial evaluation as the kind.
+
+67
+00:04:08,439 --> 00:04:11,228
+It opens with the note from your recorded visit,
+
+68
+00:04:11,248 --> 00:04:13,437
+so this is where the two ways meet.
+
+69
+00:04:13,855 --> 00:04:16,818
+Under it, her intake and her first results
+
+70
+00:04:16,838 --> 00:04:19,341
+are already filled in from the forms.
+
+71
+00:04:19,684 --> 00:04:22,338
+You add the goals and the plan of care.
+
+72
+00:04:22,686 --> 00:04:24,953
+When you approve and sign, the evaluation
+
+73
+00:04:24,973 --> 00:04:27,731
+is locked, together with its numbers.
+
+74
+00:04:28,435 --> 00:04:31,317
+Four weeks later, Denise answers the same form again,
+
+75
+00:04:31,337 --> 00:04:34,223
+and this is where forms help the most.
+
+76
+00:04:34,714 --> 00:04:37,748
+In the progress note, today's score sits beside her
+
+77
+00:04:37,768 --> 00:04:40,618
+first one, with a chart of the change.
+
+78
+00:04:41,058 --> 00:04:44,861
+She started at thirty-eight percent, and now she's at eighteen.
+
+79
+00:04:45,476 --> 00:04:49,917
+Mark how each goal is going, and write why she still needs care.
+
+80
+00:04:50,424 --> 00:04:52,668
+If your summary has a number that isn't in
+
+81
+00:04:52,688 --> 00:04:55,864
+the results, you'll see a warning before you sign.
+
+82
+00:04:56,566 --> 00:05:00,891
+At her last visit, the discharge summary asks why care is ending.
+
+83
+00:05:01,150 --> 00:05:04,697
+Her goals are met, and her final score is eight percent.
+
+84
+00:05:05,158 --> 00:05:07,904
+Print it, or save it as a PDF.
+
+85
+00:05:08,618 --> 00:05:10,459
+Here is a simple way to decide.
+
+86
+00:05:10,820 --> 00:05:12,692
+Use a template when the story matters
+
+87
+00:05:12,712 --> 00:05:15,644
+most, because the note follows the conversation.
+
+88
+00:05:16,133 --> 00:05:18,377
+Use forms when you want the same measures
+
+89
+00:05:18,397 --> 00:05:21,770
+every time, with a score and a chart.
+
+90
+00:05:22,303 --> 00:05:24,907
+And on a first visit, use both, because the
+
+91
+00:05:24,927 --> 00:05:29,101
+evaluation from forms already includes the visit note.
+
+92
+00:05:29,747 --> 00:05:31,909
+To begin, pick the one report you write
+
+93
+00:05:31,929 --> 00:05:34,501
+most often, and set it up this week.
+
+94
+00:05:35,227 --> 00:05:37,704
+Your first hundred and eighty minutes and twenty-five
+
+95
+00:05:37,724 --> 00:05:41,108
+PDF pages are free, with no card needed.
