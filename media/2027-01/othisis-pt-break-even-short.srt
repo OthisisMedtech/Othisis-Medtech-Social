@@ -1,0 +1,51 @@
+1
+00:00:00,350 --> 00:00:03,430
+In this small clinic, Monday and Tuesday pay the bills,
+
+2
+00:00:03,450 --> 00:00:05,616
+and the rest of the week pays the owner.
+
+3
+00:00:05,910 --> 00:00:10,128
+At one hundred fifty dollars a visit, this cash PT clinic covers
+
+4
+00:00:10,148 --> 00:00:14,821
+every bill, and the owner's pay, with twenty-five visits a week.
+
+5
+00:00:15,105 --> 00:00:18,571
+At one hundred twenty-five dollars, it needs thirty.
+
+6
+00:00:19,115 --> 00:00:21,986
+So add up your costs and your pay, divide by
+
+7
+00:00:22,006 --> 00:00:24,671
+your price, and divide by the weeks you work.
+
+8
+00:00:25,228 --> 00:00:28,576
+Ten visits a week pay the bills, twenty-five pay you
+
+9
+00:00:28,596 --> 00:00:32,027
+as well, and thirty pay for a front desk.
+
+10
+00:00:32,286 --> 00:00:35,566
+If you're just starting out, aim for ten first.
+
+11
+00:00:36,139 --> 00:00:40,406
+In Othisis, the calendar's week view shows the visits you have booked.
+
+12
+00:00:41,013 --> 00:00:43,490
+Your first hundred and eighty minutes and twenty-five
+
+13
+00:00:43,510 --> 00:00:46,894
+PDF pages are free, with no card needed.

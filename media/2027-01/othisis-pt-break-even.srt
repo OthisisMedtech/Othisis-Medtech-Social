@@ -1,0 +1,323 @@
+1
+00:00:00,800 --> 00:00:03,880
+In this small clinic, Monday and Tuesday pay the bills,
+
+2
+00:00:03,900 --> 00:00:06,066
+and the rest of the week pays the owner.
+
+3
+00:00:06,660 --> 00:00:10,878
+At one hundred fifty dollars a visit, this cash PT clinic covers
+
+4
+00:00:10,898 --> 00:00:15,571
+every bill, and the owner's pay, with twenty-five visits a week.
+
+5
+00:00:16,055 --> 00:00:19,521
+At one hundred twenty-five dollars, it needs thirty.
+
+6
+00:00:20,108 --> 00:00:23,876
+Here's the math, so you can find the number for your own clinic.
+
+7
+00:00:24,615 --> 00:00:26,952
+You need four numbers, which are your costs, your
+
+8
+00:00:26,972 --> 00:00:29,660
+pay, your price, and the weeks you work.
+
+9
+00:00:30,540 --> 00:00:35,260
+Our clinic is made up, with one owner, one room, and no front desk.
+
+10
+00:00:35,779 --> 00:00:37,956
+Start with a month of costs.
+
+11
+00:00:38,926 --> 00:00:42,636
+Rent is twenty-four hundred dollars, and marketing is seven hundred.
+
+12
+00:00:43,044 --> 00:00:48,333
+Software, phones, insurance, supplies and accounting add fourteen hundred.
+
+13
+00:00:48,691 --> 00:00:52,749
+Payroll taxes and benefits add fifteen hundred more.
+
+14
+00:00:53,390 --> 00:00:55,982
+Some bills come once a year, like a license or
+
+15
+00:00:56,002 --> 00:00:59,073
+a tax return, so divide each one by twelve.
+
+16
+00:00:59,668 --> 00:01:04,643
+That makes six thousand dollars a month, or seventy-two thousand a year.
+
+17
+00:01:05,632 --> 00:01:07,147
+Next comes your pay.
+
+18
+00:01:07,431 --> 00:01:10,198
+It's easy to leave this out, and then a clinic looks
+
+19
+00:01:10,218 --> 00:01:13,010
+like it breaks even while the owner works for free.
+
+20
+00:01:13,520 --> 00:01:16,101
+Half of physical therapists in the US earned more
+
+21
+00:01:16,121 --> 00:01:19,595
+than one hundred two thousand, seven hundred sixty dollars
+
+22
+00:01:19,615 --> 00:01:22,721
+in twenty twenty-five, so we'll start there.
+
+23
+00:01:23,325 --> 00:01:25,441
+Together, the clinic has to bring in about
+
+24
+00:01:25,461 --> 00:01:29,949
+one hundred seventy-five thousand dollars a year.
+
+25
+00:01:30,882 --> 00:01:33,465
+Divide that by the price of one visit.
+
+26
+00:01:33,878 --> 00:01:38,110
+If your evaluation costs more than a follow-up, use the average.
+
+27
+00:01:38,675 --> 00:01:42,161
+One evaluation at two hundred twenty dollars, and seven
+
+28
+00:01:42,181 --> 00:01:46,878
+follow-ups at one hundred forty, average one hundred fifty.
+
+29
+00:01:47,530 --> 00:01:50,006
+At one hundred fifty dollars, it takes
+
+30
+00:01:50,026 --> 00:01:53,550
+about eleven hundred sixty-five visits a year.
+
+31
+00:01:54,408 --> 00:01:57,177
+Now divide by the weeks you really work.
+
+32
+00:01:57,631 --> 00:02:00,386
+Take out vacation, holidays and sick
+
+33
+00:02:00,406 --> 00:02:04,080
+days, and fifty-two weeks become forty-eight.
+
+34
+00:02:04,530 --> 00:02:06,867
+That comes to twenty-five visits a week,
+
+35
+00:02:06,887 --> 00:02:09,447
+rounded up, and this is your break-even.
+
+36
+00:02:10,422 --> 00:02:13,362
+If each visit takes an hour, that's five patients
+
+37
+00:02:13,382 --> 00:02:16,767
+a day, with time left for notes and calls.
+
+38
+00:02:17,507 --> 00:02:20,808
+For comparison, therapists in private outpatient clinics who
+
+39
+00:02:20,828 --> 00:02:24,175
+mostly treat patients had a median of fifty-one
+
+40
+00:02:24,195 --> 00:02:27,370
+visits a week, in a twenty seventeen survey.
+
+41
+00:02:27,963 --> 00:02:30,976
+This clinic breaks even at about half of that.
+
+42
+00:02:31,928 --> 00:02:35,371
+You can also work out how many new patients that takes.
+
+43
+00:02:35,863 --> 00:02:41,488
+In a study of one cash PT clinic, patients came eight times on average.
+
+44
+00:02:42,113 --> 00:02:44,334
+At eight visits each, twenty-five a week
+
+45
+00:02:44,354 --> 00:02:47,088
+means about three new patients every week.
+
+46
+00:02:48,007 --> 00:02:51,276
+Some booked visits won't happen, so plan for that too.
+
+47
+00:02:51,675 --> 00:02:55,745
+If one in ten cancels, book twenty-eight to keep twenty-five.
+
+48
+00:02:56,605 --> 00:03:00,407
+Now change one number at a time, and watch the answer move.
+
+49
+00:03:00,998 --> 00:03:03,253
+Drop the price to one hundred twenty-five
+
+50
+00:03:03,273 --> 00:03:06,043
+dollars, and you need thirty visits.
+
+51
+00:03:06,560 --> 00:03:10,200
+Raise it to one hundred seventy-five, and you need twenty-one.
+
+52
+00:03:10,941 --> 00:03:15,115
+Sell ten visits for the price of nine, and you need twenty-seven.
+
+53
+00:03:15,805 --> 00:03:19,596
+Take two more weeks off, and that adds one visit a week.
+
+54
+00:03:20,205 --> 00:03:22,832
+Hire a front desk person for three thousand
+
+55
+00:03:22,852 --> 00:03:25,923
+dollars a month, and you need thirty visits.
+
+56
+00:03:26,496 --> 00:03:30,029
+So a twenty-five dollar discount costs this clinic
+
+57
+00:03:30,049 --> 00:03:32,922
+about as much as a front desk person.
+
+58
+00:03:33,957 --> 00:03:36,123
+Now you can set three goals.
+
+59
+00:03:36,528 --> 00:03:39,876
+Ten visits a week pay the bills, twenty-five pay you
+
+60
+00:03:39,896 --> 00:03:43,327
+as well, and thirty pay for a front desk.
+
+61
+00:03:43,886 --> 00:03:47,166
+If you're just starting out, aim for ten first.
+
+62
+00:03:47,645 --> 00:03:49,877
+Past that point, each extra visit counts for
+
+63
+00:03:49,897 --> 00:03:52,539
+more, because your bills are already covered.
+
+64
+00:03:52,850 --> 00:03:55,500
+Five more visits a week, over forty-eight weeks,
+
+65
+00:03:55,520 --> 00:03:58,441
+bring in thirty-six thousand dollars a year.
+
+66
+00:03:59,455 --> 00:04:02,340
+Once you know your number, check it every month.
+
+67
+00:04:03,629 --> 00:04:07,896
+In Othisis, the calendar's week view shows the visits you have booked.
+
+68
+00:04:08,475 --> 00:04:12,730
+When you book one, your patient gets an email with the day and time.
+
+69
+00:04:13,413 --> 00:04:17,982
+Then open Invoices and superbills, and choose This month.
+
+70
+00:04:18,390 --> 00:04:22,761
+You'll see your paid visits, what you've collected, and what's still owed.
+
+71
+00:04:23,336 --> 00:04:27,278
+For this clinic, about one hundred paid visits is a good month.
+
+72
+00:04:27,909 --> 00:04:31,384
+If a visit is still owed, open its invoice, and
+
+73
+00:04:31,404 --> 00:04:35,090
+print it, download it, or email it to your patient.
+
+74
+00:04:35,619 --> 00:04:38,479
+Once it's paid, you can send them a superbill, so
+
+75
+00:04:38,499 --> 00:04:41,396
+they can ask their insurer to pay them back.
+
+76
+00:04:42,225 --> 00:04:45,096
+So add up your costs and your pay, divide by
+
+77
+00:04:45,116 --> 00:04:47,781
+your price, and divide by the weeks you work.
+
+78
+00:04:49,003 --> 00:04:50,957
+Write that number where you'll see it, and check
+
+79
+00:04:50,977 --> 00:04:53,374
+it on the first Monday of each month.
+
+80
+00:04:54,003 --> 00:04:56,480
+Your first hundred and eighty minutes and twenty-five
+
+81
+00:04:56,500 --> 00:04:59,884
+PDF pages are free, with no card needed.
